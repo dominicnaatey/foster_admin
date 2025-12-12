@@ -16,13 +16,6 @@
       "type": "string",
       "required": true
     },
-    "content": {
-      "type": "richtext"
-    },
-    "slug": {
-      "type": "uid",
-      "targetField": "title"
-    },
     "featured_image": {
       "type": "media",
       "multiple": false,
@@ -30,6 +23,13 @@
       "allowedTypes": [
         "images"
       ]
+    },
+    "content": {
+      "type": "richtext"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title"
     }
   }
 }
