@@ -34,4 +34,11 @@ export default ({ env }) => [
   'strapi::session',
   'strapi::favicon',
   'strapi::public',
+  {
+    name: 'strapi::compression',
+    config: {
+      gzip: true,
+      br: false, // Brotli is often slower to compress on the fly, Gzip is safer for CPU
+    },
+  },
 ];
