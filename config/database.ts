@@ -3,16 +3,6 @@ import path from 'path';
 const databaseConfig = ({ env }: { env: Strapi.Env }) => {
   const client = env('DATABASE_CLIENT', 'sqlite') as string;
 
-  if (client === 'postgres') {
-    // eslint-disable-next-line @typescript-eslint/ban-ts-comment
-    // @ts-ignore
-    const { neonConfig } = require('@neondatabase/serverless');
-    // eslint-disable-next-line @typescript-eslint/ban-ts-comment
-    // @ts-ignore
-    const ws = require('ws');
-    neonConfig.webSocketConstructor = ws;
-  }
-
   const connections = {
     mysql: {
       connection: {
